@@ -1,0 +1,6 @@
+{
+  "name": "Sister Birthday Card",
+  "description": "An interactive, beautifully animated folding birthday card for your sister with floating balloon animations and customized color themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

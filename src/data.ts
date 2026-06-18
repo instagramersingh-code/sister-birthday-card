@@ -1,0 +1,153 @@
+import { ColorTheme, BirthdayMessage } from './types';
+
+export const THEMES: ColorTheme[] = [
+  {
+    id: 'immersive_cosmic',
+    name: 'Immersive Cosmic Glass',
+    emoji: '🌌',
+    background: 'bg-immersive-cosmic text-white',
+    badgeBg: 'bg-rose-500/10 border-rose-500/30',
+    badgeText: 'text-[#ff477e]',
+    cardCoverBg: 'glass-card text-white',
+    cardInsideBg: 'glass-inside-dark text-white',
+    cardInsideText: 'text-slate-100',
+    ribbonColor: 'bg-amber-400 border-amber-300',
+    ribbonKnotColor: 'bg-amber-500 shadow-amber-300/50',
+    accentColor: '#ff477e',
+    emojiColors: ['text-[#ff477e]', 'text-[#70d6ff]', 'text-[#ffd700]'],
+    balloonColors: ['#ff477e', '#ff7eb3', '#70d6ff', '#ffd700', '#b5179e'],
+    sparkleColor: 'text-[#ffd700]',
+    textColor: 'text-[#ffd700]',
+    buttonClass: 'bg-[#ff477e] hover:bg-[#ff477e]/95 text-white border border-[#ff477e]/40 shadow-[0_0_20px_rgba(255,71,126,0.3)] hover:shadow-[0_0_30px_rgba(255,71,126,0.5)] focus:ring-[#ff477e]'
+  },
+  {
+    id: 'blush_rose',
+    name: 'Blush & Rose Gold',
+    emoji: '🌸',
+    background: 'bg-gradient-to-tr from-rose-50 via-pink-100 to-rose-200',
+    badgeBg: 'bg-rose-50 border-rose-200',
+    badgeText: 'text-rose-700',
+    cardCoverBg: 'bg-gradient-to-br from-rose-500 via-pink-600 to-rose-700',
+    cardInsideBg: 'bg-rose-50/95',
+    cardInsideText: 'text-rose-950',
+    ribbonColor: 'bg-amber-400 border-amber-300',
+    ribbonKnotColor: 'bg-amber-500 shadow-amber-300/50',
+    accentColor: '#f43f5e',
+    emojiColors: ['text-rose-500', 'text-pink-500', 'text-rose-400'],
+    balloonColors: ['#fb7185', '#f43f5e', '#fda4af', '#fecdd3', '#fb923c', '#e11d48'],
+    sparkleColor: 'text-rose-400',
+    textColor: 'text-rose-800',
+    buttonClass: 'bg-gradient-to-r from-rose-500 to-pink-600 text-white shadow-rose-300/50 hover:shadow-rose-400/60 focus:ring-rose-400'
+  },
+  {
+    id: 'dreamy_lavender',
+    name: 'Dreamy Periwinkle',
+    emoji: '✨',
+    background: 'bg-gradient-to-tr from-indigo-50 via-purple-100 to-fuchsia-150',
+    badgeBg: 'bg-purple-50 border-purple-200',
+    badgeText: 'text-purple-700',
+    cardCoverBg: 'bg-gradient-to-br from-indigo-500 via-purple-600 to-fuchsia-700',
+    cardInsideBg: 'bg-purple-50/95',
+    cardInsideText: 'text-purple-950',
+    ribbonColor: 'bg-rose-400 border-rose-300',
+    ribbonKnotColor: 'bg-rose-500 shadow-rose-300/50',
+    accentColor: '#8b5cf6',
+    emojiColors: ['text-purple-500', 'text-fuchsia-500', 'text-indigo-400'],
+    balloonColors: ['#a78bfa', '#c084fc', '#e879f9', '#a5b4fc', '#818cf8', '#e9d5ff'],
+    sparkleColor: 'text-purple-400',
+    textColor: 'text-purple-800',
+    buttonClass: 'bg-gradient-to-r from-purple-600 to-indigo-600 text-white shadow-purple-300/50 hover:shadow-purple-400/60 focus:ring-purple-400'
+  },
+  {
+    id: 'sunset_coral',
+    name: 'Sunset Peach & Gold',
+    emoji: '🍑',
+    background: 'bg-gradient-to-tr from-amber-50 via-orange-100 to-rose-200',
+    badgeBg: 'bg-amber-50 border-amber-200',
+    badgeText: 'text-amber-800',
+    cardCoverBg: 'bg-gradient-to-br from-amber-500 via-orange-500 to-rose-600',
+    cardInsideBg: 'bg-amber-50/95',
+    cardInsideText: 'text-amber-950',
+    ribbonColor: 'bg-rose-500 border-rose-300',
+    ribbonKnotColor: 'bg-rose-600 shadow-rose-300/50',
+    accentColor: '#f97316',
+    emojiColors: ['text-amber-600', 'text-orange-500', 'text-rose-500'],
+    balloonColors: ['#fb923c', '#f87171', '#fcd34d', '#f43f5e', '#fed7aa', '#f59e0b'],
+    sparkleColor: 'text-amber-500',
+    textColor: 'text-amber-900',
+    buttonClass: 'bg-gradient-to-r from-amber-500 to-orange-600 text-white shadow-orange-300/50 hover:shadow-orange-400/60 focus:ring-orange-400'
+  },
+  {
+    id: 'tiffany_teal',
+    name: 'Tiffany Mint & Cream',
+    emoji: '🌿',
+    background: 'bg-gradient-to-tr from-teal-50 via-emerald-100 to-cyan-150',
+    badgeBg: 'bg-teal-50 border-teal-200',
+    badgeText: 'text-teal-800',
+    cardCoverBg: 'bg-gradient-to-br from-teal-500 via-emerald-600 to-cyan-600',
+    cardInsideBg: 'bg-card border-none bg-teal-50/95',
+    cardInsideText: 'text-teal-950',
+    ribbonColor: 'bg-rose-400 border-rose-200',
+    ribbonKnotColor: 'bg-rose-500 shadow-rose-300/50',
+    accentColor: '#0d9488',
+    emojiColors: ['text-teal-600', 'text-emerald-500', 'text-cyan-500'],
+    balloonColors: ['#2dd4bf', '#34d399', '#38bdf8', '#5eedcd', '#14b8a6', '#bae6fd'],
+    sparkleColor: 'text-teal-400',
+    textColor: 'text-teal-900',
+    buttonClass: 'bg-gradient-to-r from-teal-600 to-emerald-600 text-white shadow-teal-300/50 hover:shadow-teal-400/60 focus:ring-teal-400'
+  },
+  {
+    id: 'magical_cosmic',
+    name: 'Night Sparkle (Dark)',
+    emoji: '🌙',
+    background: 'bg-gradient-to-tr from-gray-950 via-purple-950 to-indigo-950',
+    badgeBg: 'bg-purple-950/60 border-purple-800',
+    badgeText: 'text-purple-300',
+    cardCoverBg: 'bg-gradient-to-br from-indigo-800 via-purple-800 to-pink-800',
+    cardInsideBg: 'bg-slate-900/95 border-purple-900',
+    cardInsideText: 'text-slate-100',
+    ribbonColor: 'bg-amber-400 border-amber-300',
+    ribbonKnotColor: 'bg-amber-500 shadow-amber-300/50',
+    accentColor: '#f472b6',
+    emojiColors: ['text-pink-400', 'text-purple-400', 'text-amber-400'],
+    balloonColors: ['#f472b6', '#c084fc', '#818cf8', '#fbcfe8', '#fde047', '#38bdf8'],
+    sparkleColor: 'text-amber-400',
+    textColor: 'text-purple-200',
+    buttonClass: 'bg-gradient-to-r from-indigo-600 via-purple-600 to-pink-600 text-white shadow-purple-950/80 hover:shadow-pink-900/50 focus:ring-purple-500'
+  }
+];
+
+export const MESSAGES: BirthdayMessage[] = [
+  {
+    id: 'emotional',
+    category: 'Heartfelt & Warm',
+    emoji: '💖',
+    title: 'To the world\'s best sister!',
+    originalEnglish: 'You aren\'t just my incredible sister, you are my favorite secret-keeper, my laughter-giver, and my lifelong helper! May your special day bring you as much pure happiness and joy as you have always given to everyone around you.',
+    sweetHindiMix: 'Meri pyaari behna, janamdin ki dheron shubhkaamnaayein! Hamesha haste muskuraate raho aur jo chaho, tumhe woh sab mile.'
+  },
+  {
+    id: 'playful',
+    category: 'Sweet & Customised',
+    emoji: '🍭',
+    title: 'Sweeter than any Birthday Cake!',
+    originalEnglish: 'We might bicker about the simplest things and hoard the TV remote, but you are the absolute sweet soul holding my heart. I am so lucky to have grown up next to your warmth and shining light. Have the best celebration ever!',
+    sweetHindiMix: 'Ghar ki sabse pyari aur sweet behen ko janamdin ki dheron badhai! Thank you for always.'
+  },
+  {
+    id: 'funny',
+    category: 'Sassy & Fun 🥳',
+    emoji: '😜',
+    title: 'Part-time Annoyer, Full-time Bestie!',
+    originalEnglish: 'Happy Birthday to my sister who got the second best looks in the family! Thank you for always being the crazy partner in all my crimes and keeping Mom and Dad distracted. You rock!',
+    sweetHindiMix: 'Happy Birthday, dramebaaz queen! Party kab mil rahi hai? Hamesha aise hi bindass aur khush raho!'
+  },
+  {
+    id: 'blessing',
+    category: 'Blessings & Love ✨',
+    emoji: '🙏',
+    title: 'Abundant Blessings, Dear Sister',
+    originalEnglish: 'As you step into another gorgeous year of your life, I pray that God blesses you with unlimited career progress, deep peace of mind, true love, and robust health. Always remember that I am right behind you as your biggest cheerleader!',
+    sweetHindiMix: 'Aapko janamdin ki dheron shubhkaamnaayein. Bhagwan aapki sabhi manokaamnaayein poori karein aur aap hamesha swasth rahein.'
+  }
+];
